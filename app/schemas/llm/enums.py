@@ -16,3 +16,4 @@ class ProviderName(StrEnum):
     GOOGLE = "google"
     OPENAI = "openai"
     ANTHROPIC = "anthropic"
+    GROQ = "groq"

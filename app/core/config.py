@@ -16,6 +16,7 @@ class AppSettings(BaseSettings):
     app_description: str = "A gateway for LLMs"
     debug: bool = False
     google_api_key: SecretStr | None = None
+    groq_api_key: SecretStr | None = None
 
 
 settings = AppSettings()
